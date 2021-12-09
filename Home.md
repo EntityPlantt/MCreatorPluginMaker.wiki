@@ -1,0 +1,2 @@
+# Welcome to the MCreatorPluginMaker wiki!
+[MCreatorPluginMaker](https://entityplantt.github.io/MCreatorPluginMaker) is a plugin maker for [MCreator](https://mcreator.net/about), which is a mod maker for [Minecraft](https://minecraft.net).
